@@ -1,0 +1,8 @@
+{
+  "name": "AI Camera Vision V2",
+  "description": "Nền tảng giám sát thông minh bằng AI, phân tích hành vi, cảnh báo sự cố đa tầng và trợ lý truy vấn dữ liệu camera.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
